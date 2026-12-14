@@ -1,6 +1,6 @@
 # Issue tracker: GitHub
 
-Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all operations.
+The Nortech product specification is in [project.md](../../project.md). Use the `gh` CLI with the Nortech GitHub repository once it is configured.
 
 ## Conventions
 
@@ -11,7 +11,7 @@ Issues and specs for this repo live as GitHub issues. Use the `gh` CLI for all o
 - **Apply / remove labels**: `gh issue edit <number> --add-label "..."` / `--remove-label "..."`
 - **Close**: `gh issue close <number> --comment "..."`
 
-Infer the repo from `git remote -v`; `gh` does this automatically when run inside a clone.
+Check `git remote -v` and use `--repo` to target the Nortech repository explicitly. The `upstream` remote points to the original template repository.
 
 ## Pull requests as a triage surface
 

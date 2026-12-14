@@ -18,8 +18,8 @@ Keep `.env.example`, `src/env.js`, and this file in sync.
 | `BASE_URL` | `http://localhost:3000` | Baked into canonical/OG metadata. LAN phone testing overrides per-process (see `docs/pwa.md`). |
 | `NEXTAUTH_URL` | same origin as `BASE_URL` | Auth.js base URL. Must match OAuth callback registrations. |
 | `AUTH_SECRET` | `openssl rand -base64 32` | Signs JWT sessions. Rotate on leak. |
-| `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` | from GitHub Developer Settings | Required only if GitHub login enabled. |
-| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | from Google Cloud Console | Required only if Google login enabled. |
+| `GITHUB_CLIENT_ID` / `GITHUB_CLIENT_SECRET` | from GitHub Developer Settings | The environment schema requires nonempty values. Successful GitHub sign-in requires valid credentials. |
+| `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` | from Google Cloud Console | The environment schema requires nonempty values. Successful Google sign-in requires valid credentials. |
 | `GOOGLE_SITE_VERIFICATION` | verification token | Search-console token; keep non-empty even if unused. |
 | `UPSTASH_REDIS_REST_URL` / `UPSTASH_REDIS_REST_TOKEN` | from Upstash | Rate limiting. Dev skips limiting without them, but validation still requires values — use placeholders locally. |
 | `NODE_ENV` | `development` \| `test` \| `production` | Defaults to `development`. |

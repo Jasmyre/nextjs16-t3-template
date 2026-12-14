@@ -122,7 +122,7 @@ Biome's linter will catch most issues automatically. Focus your attention on:
 
 ## Memory Bank
 
-This project maintains a `memory-bank/` directory with living documentation. **Always consult these files before making changes and update them when completing work.**
+Read all files in `memory-bank/` at the start of every task. Use [project.md](project.md) as the authoritative Nortech product specification and update the memory bank when project context or progress changes.
 
 ### Key Files
 
@@ -156,7 +156,7 @@ Most formatting and common issues are automatically fixed by Biome. Run `npm exe
 
 ### Issue tracker
 
-Issues live as GitHub Issues in `Jasmyre/nextjs16-t3-template`, operated via the `gh` CLI. See `docs/agents/issue-tracker.md`.
+Use the Nortech repository for project issues once its GitHub remote is configured. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

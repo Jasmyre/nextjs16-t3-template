@@ -1,6 +1,6 @@
-# nextjs16-t3-template
+# Nortech Operations Hub
 
-A production-oriented T3-style starter built on Next.js 16 App Router, with integrated authentication, typed APIs, Prisma/PostgreSQL persistence, and modern UI primitives. It is designed as a practical foundation for teams that want strong defaults for auth, data access, and developer workflow while keeping the codebase straightforward to extend.
+[project.md](project.md) defines the requirements for Nortech's internal revenue intelligence and customer engagement platform. The current code is the inherited Next.js foundation with authentication, typed APIs, PostgreSQL persistence, and example screens. The documentation below describes that foundation. See the [project status](memory-bank/progress.md) for pending Nortech features.
 
 ## Docs
 
@@ -22,7 +22,7 @@ A production-oriented T3-style starter built on Next.js 16 App Router, with inte
 | [SECURITY.md](SECURITY.md) | Reporting + controls |
 | [CHANGELOG.md](CHANGELOG.md) | Release history |
 
-Domain vocabulary: [CONTEXT.md](CONTEXT.md). Decisions: [docs/adr/](docs/adr/README.md).
+Inherited authorization and API terms are defined in [CONTEXT.md](CONTEXT.md). See [docs/adr/](docs/adr/README.md) for architecture decisions.
 
 ## Core Features
 
@@ -67,13 +67,7 @@ Domain vocabulary: [CONTEXT.md](CONTEXT.md). Decisions: [docs/adr/](docs/adr/REA
 
 ## Local Setup
 
-1. Install dependencies:
-
-```bash
-npm install
-```
-
-2. Create your environment file:
+1. Create your environment file.
 
 ```bash
 cp .env.example .env
@@ -85,12 +79,18 @@ On Windows PowerShell, use:
 Copy-Item .env.example .env
 ```
 
-3. Fill in all required values in `.env` — see [docs/env.md](docs/env.md).
+2. Fill in the required values in `.env` using [docs/env.md](docs/env.md). Set `DATABASE_URL` before installing because the postinstall script generates the Prisma client.
 
-4. Apply database schema and generate Prisma client:
+3. Install the locked dependencies.
 
 ```bash
-npm run db:generate
+npm ci
+```
+
+4. Apply the committed database migrations.
+
+```bash
+npm run db:migrate
 ```
 
 5. Start the development server:

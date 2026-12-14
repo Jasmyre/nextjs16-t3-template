@@ -1,15 +1,19 @@
 # Technical Context
 
+This page describes the cloned foundation at `a1dd368`. See [project.md §7](../project.md#7-technical-architecture) for planned integrations.
+
 ## Stack
 
 - Next.js 16.3, React 19, TypeScript
 - NextAuth 5 beta with Credentials, GitHub, and Google providers
-- tRPC 11 with React Query and SuperJSON
+- tRPC 11 with TanStack Query and SuperJSON, plus versioned REST with OpenAPI and Scalar
 - Prisma 7 with PostgreSQL and `pg`
 - Tailwind CSS 4, Radix UI, shadcn-style components, next-themes
 - Zod and React Hook Form for validation/forms
 - `server-only` guard on service and data-access modules
 - Ultracite and Biome for formatting/linting
+- Upstash Redis for public rate-limited procedures, Serwist for assets-only PWA caching
+- Vitest for unit and PostgreSQL integration tests, Playwright for browser tests
 
 ## Commands
 
@@ -19,4 +23,4 @@
 - `npm run check` / `npm run fix` — Ultracite validation/fixes
 - `npm run db:generate`, `db:migrate`, `db:push`, `db:studio` — Prisma workflows
 
-The repository uses npm (`npm@11.4.1`) and requires Node.js 20+ according to the README. Environment setup is based on `.env.example` copied to `.env`. Required operational configuration includes `BASE_URL`, `DATABASE_URL`, `AUTH_SECRET`, `NEXTAUTH_URL`, and provider credentials when Google/GitHub sign-in is enabled. Redis and Google verification variables are also supported by the environment schema.
+The repository pins `npm@11.4.1` and uses `npm ci` for locked installs. Copy [.env.example](../.env.example) to `.env` and follow [src/env.js](../src/env.js) for the validated values. The inherited configuration requires the application URLs, PostgreSQL URL, Auth.js secret, Google and GitHub provider settings, Google site verification, Upstash Redis settings, and maintenance flag. Use `DATABASE_URL_TEST` for the separate integration database.

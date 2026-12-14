@@ -1,5 +1,7 @@
 # System Patterns
 
+These patterns describe the inherited implementation. Its post and dashboard code demonstrates the application boundaries. Nortech's data, synchronization, and communication requirements are defined in [project.md](../project.md).
+
 ## Application boundaries
 
 - Next.js 16 App Router is the application boundary; server-first patterns are preferred.
