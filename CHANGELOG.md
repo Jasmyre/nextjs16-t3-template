@@ -2,6 +2,10 @@
 
 Follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/) (Unreleased-first). Distilled from `memory-bank/progress.md`.
 
+## 0.2.0 (2026-12-14)
+
+**Full Changelog**: https://github.com/Jasmyre/nextjs16-t3-template/compare/v0.1.0...v0.2.0
+
 ## [Unreleased]
 
 - `dev:https:lan` + `dev:https:lan:sw` phone-testing entries (LAN IP certs, worker flag).
