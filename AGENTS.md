@@ -154,6 +154,10 @@ Most formatting and common issues are automatically fixed by Biome. Run `npm exe
 
 ## Agent skills
 
+### Commit and pull request titles
+
+Follow [docs/agents/commit-titles.md](docs/agents/commit-titles.md) for Conventional Commit subjects and PR titles. The configured `googleapis/release-please-action@v5` derives releases from the squash-merged PR title.
+
 ### Issue tracker
 
 Use the Nortech repository for project issues once its GitHub remote is configured. See `docs/agents/issue-tracker.md`.

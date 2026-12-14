@@ -4,6 +4,7 @@
 
 - Cloned the template with depth one and kept its application, dependencies, migrations, tests, and CI configuration.
 - Updated [project.md](../project.md) to use the inherited stack and initialized the Nortech memory bank.
+- Documented Conventional Commit subjects and PR title guidance for contributors and AI agents.
 - Verified the locked install and Prisma generation with a temporary PostgreSQL URL. TypeScript and all 333 inherited unit tests passed.
 
 ## Inherited capabilities

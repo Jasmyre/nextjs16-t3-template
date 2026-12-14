@@ -8,7 +8,8 @@
 4. Open a PR against `main` with a **conventional title** (`feat: …`, `fix: …`, … —
    enforced by CI) plus: what changed, why, how to verify, migration notes if any.
    Squash-merge keeping the conventional title — it drives versioning
-   (see `docs/versioning.md`). Never bump `version` in `package.json` by hand.
+   (see [docs/agents/commit-titles.md](docs/agents/commit-titles.md) and
+   [docs/versioning.md](docs/versioning.md)). Never bump `version` in `package.json` by hand.
 
 ## Local setup
 
